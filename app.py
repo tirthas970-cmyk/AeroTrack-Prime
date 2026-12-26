@@ -1,7 +1,7 @@
 import streamlit as st
 from datetime import timedelta, date
-from AsteroidData import CollectAsteroidData 
-from TrajectoryEngine import MockAsteroidEngine
+from asteroidphysics.TrajectoryEngine import CollectAsteroidData
+from asteroidphysics import TrajectoryEngine.m
 from Markdown import Markdown
 import streamlit.components.v1 as components
 st.set_page_config(layout="wide")
@@ -10,8 +10,8 @@ import base64
 import matplotlib
 matplotlib.use('Agg')  
 import matplotlib.pyplot as plt
-from Plot import PlotNewPoint
-from TrajectoryEngine import AsteroidStatus
+from ml import PlotNewPoint
+from asteroidphysics import AsteroidStatus
 
 # Setup Data
 API_KEY = st.secrets["nasa_key"]
